@@ -28,7 +28,7 @@ const instagram = [
   { src: 'detalle-arcilla', alt: 'Detalle de una bacha COCO color arcilla' },
 ];
 
-const heroVideoLabel = 'Bachas COCO New York, Roma, Paris, Asunción y Dubai cambiando de color';
+const heroVideoLabel = 'Bachas COCO de distintos colores instaladas en baños';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -54,27 +54,27 @@ export default function Home() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* Hero */}
-      {/* Video a todo el ancho; el fondo es el mismo tono del video para que se funda */}
-      <section className="relative bg-[#f4f2ee] lg:flex lg:min-h-[calc(100dvh-6rem)] lg:items-center">
+      {/* Video a todo el ancho con escenas de baño; en escritorio el texto va encima, en celular debajo */}
+      <section className="relative lg:flex lg:min-h-[calc(100dvh-6rem)] lg:items-center">
         <div className="relative aspect-square sm:aspect-[4/3] lg:hidden">
           <AutoplayVideo
             src="/videos/hero-celular.mp4"
             poster="/videos/hero-celular-poster.webp"
             label={heroVideoLabel}
-            className="absolute inset-0 size-full object-contain"
+            className="absolute inset-0 size-full object-cover"
           />
         </div>
-        <div className="absolute inset-0 hidden lg:block">
+        <div className="absolute inset-0 hidden bg-tinta lg:block">
           <AutoplayVideo
             src="/videos/hero-escritorio.mp4"
             poster="/videos/hero-escritorio-poster.webp"
             label={heroVideoLabel}
-            className="size-full object-cover object-right"
+            className="size-full object-cover"
           />
-          <div className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-[#f4f2ee] via-[#f4f2ee]/80 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-tinta/70 via-tinta/30 to-transparent" />
         </div>
-        <div className="relative mx-auto flex w-full max-w-7xl flex-col justify-center gap-5 px-4 py-10 md:gap-6 md:px-8 lg:py-16">
-          <p className={eyebrow}>{site.madeInHero}</p>
+        <div className="relative mx-auto flex w-full max-w-7xl flex-col justify-center gap-5 px-4 py-10 md:gap-6 md:px-8 lg:py-16 lg:text-hueso">
+          <p className={`${eyebrow} lg:text-hueso/80`}>{site.madeInHero}</p>
           <p lang="en" className="text-[2.75rem] leading-[1.02] font-light tracking-tight md:text-7xl">
             Sculpted.
             <br />
@@ -82,12 +82,18 @@ export default function Home() {
             <br />
             Timeless.
           </p>
-          <h1 className="max-w-sm text-lg leading-relaxed text-concreto">
+          <h1 className="max-w-sm text-lg leading-relaxed text-concreto lg:text-hueso/90">
             Bachas de concreto de alta performance. Hechas a mano. <span lang="en">Proudly made in Paraguay.</span>
           </h1>
           <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:flex-wrap">
-            <ButtonLink href="/shop">Ver colección</ButtonLink>
-            <ButtonLink href={whatsappLink(whatsappMessages.general)} variant="secondary">
+            <ButtonLink href="/shop" className="lg:bg-hueso lg:text-carbon lg:hover:bg-beige">
+              Ver colección
+            </ButtonLink>
+            <ButtonLink
+              href={whatsappLink(whatsappMessages.general)}
+              variant="secondary"
+              className="lg:border-hueso lg:text-hueso lg:hover:bg-hueso lg:hover:text-carbon"
+            >
               <WhatsAppIcon className="size-4" />
               Consultá por WhatsApp
             </ButtonLink>
