@@ -28,6 +28,8 @@ const instagram = [
   { src: 'detalle-arcilla', alt: 'Detalle de una bacha COCO color arcilla' },
 ];
 
+const heroVideoLabel = 'Bachas COCO New York, Roma, Paris, Asunción y Dubai cambiando de color';
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Store',
@@ -52,18 +54,26 @@ export default function Home() {
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {/* Hero */}
-      <section className="lg:grid lg:min-h-[calc(100dvh-6rem)] lg:grid-cols-12">
-        <div className="relative aspect-square sm:aspect-[16/11] lg:order-2 lg:col-span-7 lg:aspect-auto">
-          <Image
-            src="/images/ambientes/bano-gris-azulado-griferia-dorada.webp"
-            alt="Bacha COCO gris azulado sobre una mesada clara, con grifería de pared dorada"
-            fill
-            priority
-            sizes="(min-width: 1024px) 58vw, 100vw"
-            className="object-cover object-[35%_70%]"
+      {/* Video a todo el ancho; el fondo es el mismo tono del video para que se funda */}
+      <section className="relative bg-[#f4f2ee] lg:flex lg:min-h-[calc(100dvh-6rem)] lg:items-center">
+        <div className="relative aspect-square sm:aspect-[4/3] lg:hidden">
+          <AutoplayVideo
+            src="/videos/hero-celular.mp4"
+            poster="/videos/hero-celular-poster.webp"
+            label={heroVideoLabel}
+            className="absolute inset-0 size-full object-contain"
           />
         </div>
-        <div className="flex flex-col justify-center gap-5 px-4 py-10 md:gap-6 md:px-8 lg:col-span-5 lg:py-16 lg:pr-12 lg:pl-[max(2rem,calc((100vw-80rem)/2+2rem))]">
+        <div className="absolute inset-0 hidden lg:block">
+          <AutoplayVideo
+            src="/videos/hero-escritorio.mp4"
+            poster="/videos/hero-escritorio-poster.webp"
+            label={heroVideoLabel}
+            className="size-full object-cover object-right"
+          />
+          <div className="absolute inset-y-0 left-0 w-1/2 bg-gradient-to-r from-[#f4f2ee] via-[#f4f2ee]/80 to-transparent" />
+        </div>
+        <div className="relative mx-auto flex w-full max-w-7xl flex-col justify-center gap-5 px-4 py-10 md:gap-6 md:px-8 lg:py-16">
           <p className={eyebrow}>{site.madeInHero}</p>
           <p lang="en" className="text-[2.75rem] leading-[1.02] font-light tracking-tight md:text-7xl">
             Sculpted.
