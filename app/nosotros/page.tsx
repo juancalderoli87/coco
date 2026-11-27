@@ -83,10 +83,26 @@ export default function NosotrosPage() {
             <p className="mb-3 text-[11px] tracking-[var(--tracking-label)] text-concreto uppercase">Fundador</p>
             <h2 className="text-3xl font-light md:text-5xl">Juan Calderoli</h2>
             <p className="mt-2 text-sm tracking-[0.12em] uppercase">Arquitecto</p>
-            <p className="mt-6 max-w-lg leading-relaxed">
-              Más de 15 años en diseño y construcción. Juan diseña cada modelo de COCO con mirada de arquitecto:
-              proporción, espesor y detalle pensados para el espacio donde va a vivir la pieza.
-            </p>
+            <div className="mt-6 flex max-w-lg flex-col gap-4 leading-relaxed">
+              <p>
+                Juan lleva más de 15 años diseñando y construyendo espacios. En cada obra vio lo mismo: el concreto
+                estaba en todas partes, pero casi siempre escondido. Era estructura, nunca protagonista.
+              </p>
+              <p>
+                COCO nace de esa pregunta: ¿qué pasa si el material más honesto de la construcción se trabaja con el
+                cuidado de una pieza de diseño? La respuesta llevó años de prueba, error y aprendizaje, hasta llegar a
+                una mezcla propia y a una forma de hacer las cosas.
+              </p>
+              <p>
+                Hoy Juan diseña cada modelo con mirada de arquitecto: la proporción, el espesor de cada borde, la forma
+                en que la luz se apoya sobre la superficie. Nada se deja al azar, porque cada bacha va a vivir en un
+                espacio real, todos los días, durante años.
+              </p>
+              <p>
+                Y eligió hacerlo acá. Con manos paraguayas e insumos locales, para demostrar que desde Paraguay se puede
+                crear diseño que dialoga con el mundo.
+              </p>
+            </div>
           </div>
         </div>
       </section>
