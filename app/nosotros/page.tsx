@@ -90,8 +90,13 @@ export default function NosotrosPage() {
               </p>
               <p>
                 COCO nace de esa pregunta: ¿qué pasa si el material más honesto de la construcción se trabaja con el
-                cuidado de una pieza de diseño? La respuesta llevó años de prueba, error y aprendizaje, hasta llegar a
-                una mezcla propia y a una forma de hacer las cosas.
+                cuidado de una pieza de diseño? La respuesta empezó con años de prueba y error.
+              </p>
+              <p>
+                Esa búsqueda lo llevó a San Francisco. Con la beca YLAI pasó 40 días en Concreteworks, viendo de cerca
+                cómo se trabaja el concreto de diseño a otro nivel, y se formó con el Concrete Countertop Institute.
+                Volvió con una certeza: eso también se podía hacer en Paraguay. De ahí salió nuestra mezcla propia,
+                adaptada a insumos locales.
               </p>
               <p>
                 Hoy Juan diseña cada modelo con mirada de arquitecto: la proporción, el espesor de cada borde, la forma
