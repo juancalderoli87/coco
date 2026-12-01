@@ -43,6 +43,16 @@ Reglas de la lista:
 4. Cada toma dura al menos 5 segundos, aunque después se use menos.
 5. Sin música ni voz encima: el sonido real del taller sirve.
 
+## Juan a cámara
+
+Desde el 11/11/2026 hay dos reels por semana con Juan hablando (martes y viernes). Para esos:
+
+- Guion de 3 a 5 frases, en voseo, como lo diría él. La primera frase engancha con un problema ("El error más común al elegir una bacha de apoyo es..."); la última es el llamado a la acción.
+- Celular vertical a la altura de los ojos, apoyado, a un metro. Luz de frente (mirando hacia la ventana o el portón). Fondo: el taller o una bacha, no una pared vacía.
+- Se filma en una sola toma o en 2 o 3 cortes. Si se traba, que siga: se recorta después.
+- Se pueden filmar 2 o 4 de estos en la misma sesión, para varias semanas.
+- Sumar 2 o 3 tomas de apoyo (manos, la bacha de la que habla) para intercalar.
+
 ## Personas en cámara
 
 - Manos trabajando: siempre que se pueda. Es lo que hoy falta en la cuenta.

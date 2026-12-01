@@ -33,7 +33,8 @@ Instagram no lo sabe; hay que pedírselo:
 
 - ¿Cuántas consultas entraron este mes? (WhatsApp + mensajes de Instagram)
 - ¿Cuántas ventas se cerraron?
-- ¿De dónde dijo venir la gente, si lo comentó?
+- ¿De dónde vino cada consulta? Desde el 11/11/2026 Juan le pregunta a cada persona "¿cómo nos conociste?" y lo anota (Instagram, Facebook, recomendación, arquitecto, web, showroom). Pedile esa lista: es el dato que dice si el contenido está trayendo ventas.
+- ¿Cuántos comentaron una palabra clave (MADRID, TAPA, etc.) y cuántos de esos terminaron escribiendo por WhatsApp?
 
 ## Punto de partida (11 de noviembre de 2026)
 
@@ -73,5 +74,5 @@ En el Drive: `CONTENIDO COCO\CATALOGO COCO\CATÁLOGO\marketing\auditorias\<AAAA-
 ## Límites
 
 - No abrir mensajes privados ni leer conversaciones con clientes.
-- No tocar Meta Business Suite más que para leer. El portfolio de COCO se llama "cococoncretepy"; los demás portfolios de Juan son de otros negocios y no se abren.
+- No tocar Meta Business Suite más que para leer. COCO (Instagram y página de Facebook) está en el portfolio "LC Company", que comparte con Dolce Textura: elegir siempre el activo "COCO Concrete Company". El portfolio "cococoncretepy" está vacío. Los demás portfolios de Juan son de otros negocios y no se abren.
 - Si Instagram muestra un aviso de actividad inusual o pide verificación, frenar y avisarle a Juan.
