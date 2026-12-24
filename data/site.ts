@@ -15,8 +15,8 @@ export const site = {
     international: '595992901700',
   },
   instagram: {
-    handle: '@coco_concretecompany',
-    url: 'https://www.instagram.com/coco_concretecompany/',
+    handle: '@cococoncretecompany',
+    url: 'https://www.instagram.com/cococoncretecompany/',
   },
   email: 'cococoncretecompany@gmail.com',
   showroom: {
