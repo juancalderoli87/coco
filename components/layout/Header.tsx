@@ -49,6 +49,15 @@ export function Header() {
               {l.label}
             </Link>
           ))}
+          <a
+            href={site.catalogUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track="catalogo_descarga"
+            className="py-2 underline-offset-[6px] hover:underline"
+          >
+            Catálogo
+          </a>
         </nav>
 
         <CartButton className="-mr-2 lg:ml-8" />
@@ -73,6 +82,16 @@ export function Header() {
                 {l.label}
               </Link>
             ))}
+            <a
+              href={site.catalogUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-track="catalogo_descarga"
+              onClick={() => setOpen(false)}
+              className="border-b border-arena/60 py-5 text-2xl font-light"
+            >
+              Catálogo
+            </a>
           </nav>
           <p className="absolute inset-x-0 bottom-8 text-center text-[11px] tracking-[var(--tracking-label)] text-concreto uppercase">
             {site.madeIn}
