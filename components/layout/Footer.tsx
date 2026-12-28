@@ -60,6 +60,9 @@ export function Footer() {
               {l.label}
             </Link>
           ))}
+          <a href={site.catalogUrl} target="_blank" rel="noopener noreferrer" data-track="catalogo_descarga" className="hover:underline">
+            Catálogo 2027 (PDF)
+          </a>
         </Column>
       </div>
 

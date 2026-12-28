@@ -13,10 +13,9 @@ export const metadata: Metadata = {
   description: 'Escribinos por WhatsApp, descargá el catálogo 2027 o mirá la tienda de bachas COCO.',
 };
 
-const catalog2027 = '/catalogo-coco-2027.pdf';
 
 const links = [
-  { label: 'Ver catálogo 2027', href: catalog2027, note: 'PDF, 3,7 MB', external: true },
+  { label: 'Ver catálogo 2027', href: site.catalogUrl, note: 'PDF, 3,7 MB', external: true },
   { label: 'Ver la tienda', href: '/shop' },
   { label: 'Programa para profesionales', href: '/profesionales' },
   { label: 'Instagram', href: site.instagram.url, note: site.instagram.handle, external: true },

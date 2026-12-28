@@ -48,7 +48,7 @@ export const site = {
   ],
 
   /** Catálogo PDF para descargar (en /public) */
-  catalogUrl: '/catalogo-coco-2026.pdf',
+  catalogUrl: '/catalogo-coco-2027.pdf',
 
   careSummary:
     'Limpiala con agua, jabón neutro y un paño suave. Evitá productos abrasivos o muy ácidos para cuidar el sellado.',
